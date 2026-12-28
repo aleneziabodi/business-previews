@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Saloon Alkhayyal — معاينة صفحة هبوط | Preview Concept</title>
+  <style>
+    :root {
+      --ink: #1c1915;
+      --muted: #5e574c;
+      --paper: #f6f1e8;
+      --card: #fffdf9;
+      --line: #e4d9c8;
+      --gold: #8c6a32;
+      --gold-dark: #6e5224;
+      --deep: #1f2a24;
+      --deep-2: #2c3b33;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", "Geeza Pro", sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .banner {
+      background: #3d3428;
+      color: #f8f1e4;
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 0.92rem;
+      letter-spacing: 0.01em;
+    }
+    .banner strong { font-weight: 700; }
+    header.hero {
+      background:
+        radial-gradient(1200px 400px at 100% 0%, rgba(196, 160, 90, 0.18), transparent 60%),
+        linear-gradient(160deg, var(--deep), var(--deep-2));
+      color: #f7f1e6;
+      padding: 48px 20px 56px;
+    }
+    .wrap { width: min(1040px, calc(100% - 32px)); margin: 0 auto; }
+    .eyebrow {
+      display: inline-block;
+      border: 1px solid rgba(232, 210, 164, 0.45);
+      color: #e8d2a4;
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.85rem;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      line-height: 1.15;
+      margin: 0 0 8px;
+      font-weight: 700;
+    }
+    .en-name {
+      direction: ltr;
+      text-align: right;
+      color: #e8d2a4;
+      font-size: 1.15rem;
+      margin: 0 0 18px;
+    }
+    .lead { max-width: 40rem; color: #efe6d6; margin: 0 0 24px; }
+    .rating {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      align-items: baseline;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(232, 210, 164, 0.28);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 22px;
+    }
+    .rating b { font-size: 1.5rem; color: #f0d7a2; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      border: 1px solid transparent;
+    }
+    .btn-gold { background: #c4a05a; color: #1c1915; }
+    .btn-ghost { border-color: rgba(247, 241, 230, 0.45); color: #f7f1e6; }
+    main { padding: 28px 0 48px; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 18px;
+    }
+    section.card, form.card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    h2 { margin: 0 0 6px; font-size: 1.35rem; }
+    .sub { margin: 0 0 16px; color: var(--muted); font-size: 0.95rem; }
+    dl { margin: 0; }
+    .row { padding: 12px 0; border-top: 1px solid var(--line); }
+    .row:first-of-type { border-top: 0; padding-top: 0; }
+    dt { color: var(--muted); font-size: 0.86rem; }
+    dd { margin: 2px 0 0; font-weight: 650; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: right; padding: 10px 0; border-bottom: 1px solid var(--line); }
+    th { color: var(--muted); font-weight: 600; width: 42%; }
+    label { display: block; font-weight: 650; margin: 12px 0 6px; }
+    input, textarea {
+      width: 100%;
+      border: 1px solid #d5c7b2;
+      border-radius: 10px;
+      padding: 11px 12px;
+      font: inherit;
+      background: #fff;
+      color: var(--ink);
+    }
+    textarea { min-height: 110px; resize: vertical; }
+    button.btn { cursor: pointer; font: inherit; font-weight: 700; width: 100%; margin-top: 14px; }
+    .note { color: var(--muted); font-size: 0.88rem; margin: 10px 0 0; }
+    .confirm {
+      display: none;
+      margin-top: 12px;
+      background: #eef5ef;
+      border: 1px solid #c9ddce;
+      color: #1e3b2a;
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .confirm.show { display: block; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 18px 0 28px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    @media (max-width: 800px) {
+      .grid { grid-template-columns: 1fr; }
+      .en-name { text-align: right; }
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">Preview Concept — Prepared for Saloon Alkhayyal · <span>معاينة مفهوم — أُعدّت لـ Saloon Alkhayyal</span></div>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">جدة · حي الزهراء · Jeddah, Al Zahra</div>
+      <h1>Saloon Alkhayyal</h1>
+      <p class="en-name">Barber listing on Google Maps · صالون حلاقة على خرائط Google</p>
+      <p class="lead">صفحة معاينة تعرض البيانات العامة المنشورة على خرائط Google فقط: الاسم، التقييم، العنوان، الهاتف، وساعات العمل. ليست الموقع الرسمي للصالون.</p>
+      <div class="rating" aria-label="Google Maps rating">
+        <b>4.5</b>
+        <span>تقييم خرائط Google · Google Maps rating</span>
+        <span>1,737 تقييماً · 1,737 ratings</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-gold" href="tel:+966544383084">اتصال · Call 054 438 3084</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Saloon%20Alkhayyal%203897%20Helmi%20Koutbi%2C%20%D8%AD%D9%8A%20%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D8%A1%2C%20Jeddah%2023425%2C%20Saudi%20Arabia" target="_blank" rel="noopener noreferrer">الاتجاهات · Google Maps directions</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap grid">
+      <section class="card" id="details">
+        <h2>بيانات النشاط</h2>
+        <p class="sub">Business details as published on Google Maps · كما وردت في بيانات خرائط Google</p>
+        <dl>
+          <div class="row">
+            <dt>الاسم · Name</dt>
+            <dd>Saloon Alkhayyal</dd>
+          </div>
+          <div class="row">
+            <dt>العنوان · Address</dt>
+            <dd>3897 Helmi Koutbi, حي الزهراء, Jeddah 23425, Saudi Arabia</dd>
+          </div>
+          <div class="row">
+            <dt>الهاتف · Phone</dt>
+            <dd><a href="tel:+966544383084">054 438 3084</a></dd>
+          </div>
+          <div class="row">
+            <dt>التقييم · Rating</dt>
+            <dd>4.5 — تقييم خرائط Google · Google Maps rating (1,737 ratings)</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="card" id="hours">
+        <h2>ساعات العمل</h2>
+        <p class="sub">Opening hours · ساعات العمل المنشورة</p>
+        <table>
+          <thead>
+            <tr><th>اليوم · Day</th><th>الساعات · Hours</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>الاثنين · Monday</td><td>Open 24 hours</td></tr>
+            <tr><td>الثلاثاء · Tuesday</td><td>Open 24 hours</td></tr>
+            <tr><td>الأربعاء · Wednesday</td><td>Open 24 hours</td></tr>
+            <tr><td>الخميس · Thursday</td><td>Open 24 hours</td></tr>
+            <tr><td>الجمعة · Friday</td><td>Open 24 hours</td></tr>
+            <tr><td>السبت · Saturday</td><td>Open 24 hours</td></tr>
+            <tr><td>الأحد · Sunday</td><td>Open 24 hours</td></tr>
+          </tbody>
+        </table>
+        <p class="note">المصدر: Open 24 hours (Mon–Sun) كما ورد في بيانات خرائط Google.</p>
+      </section>
+
+      <form class="card" id="inquiry" novalidate>
+        <h2>طلب تواصل أو معاودة اتصال</h2>
+        <p class="sub">Service inquiry / callback request — preview only. لا يُرسل أي طلب إلى خادم.</p>
+        <label for="name">الاسم · Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <label for="phone">رقم الهاتف · Phone</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+        <label for="message">الرسالة · Message</label>
+        <textarea id="message" name="message" required></textarea>
+        <button class="btn btn-gold" type="submit">إظهار تأكيد المعاينة · Show preview confirmation</button>
+        <p class="note">هذه معاينة محلية. الضغط على الزر لا يرسل الرسالة إلى الصالون ولا إلى أي جهة أخرى.</p>
+        <div class="confirm" id="confirm" role="status" aria-live="polite"></div>
+      </form>
+
+      <section class="card">
+        <h2>حدود هذه المعاينة</h2>
+        <p class="sub">Transparency note</p>
+        <p>لا تتضمن الصفحة آراء عملاء مكتوبة، ولا أسماء فريق، ولا أسعاراً، ولا قائمة خدمات غير واردة في بيانات خرائط Google المستخدمة هنا.</p>
+        <p>للتواصل المباشر استخدم الهاتف المنشور: <a href="tel:+966544383084">054 438 3084</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">Preview Concept — Prepared for Saloon Alkhayyal. البيانات المعروضة من قائمة خرائط Google العامة بتاريخ 28 ديسمبر 2026.</div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("inquiry");
+      var confirmBox = document.getElementById("confirm");
+      if (!form || !confirmBox) return;
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var name = document.getElementById("name");
+        var phone = document.getElementById("phone");
+        var message = document.getElementById("message");
+        if (!name.value.trim() || !phone.value.trim() || !message.value.trim()) {
+          confirmBox.textContent = "يرجى تعبئة الاسم والهاتف والرسالة قبل عرض التأكيد. Please fill in name, phone, and message.";
+          confirmBox.classList.add("show");
+          return;
+        }
+        confirmBox.textContent = "تم تسجيل الطلب داخل هذه المعاينة فقط. لم يُرسل إلى أي خادم أو إلى الصالون. This preview recorded the request locally and did not send it.";
+        confirmBox.classList.add("show");
+      });
+    })();
+  </script>
+</body>
+</html>

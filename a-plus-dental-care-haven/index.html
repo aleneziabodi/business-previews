@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>A+ Dental Care Haven - Makati — Preview Concept</title>
+  <style>
+    :root {
+      --ink: #12343a;
+      --muted: #4d6a70;
+      --paper: #f4fbfb;
+      --card: #ffffff;
+      --line: #d5e7e8;
+      --teal: #0f766e;
+      --teal-dark: #0b5c56;
+      --soft: #e6f4f3;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    a { color: var(--teal-dark); }
+    .banner {
+      background: #0f766e;
+      color: #f4fffe;
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+    header.hero {
+      background:
+        radial-gradient(900px 280px at 100% 0%, rgba(255,255,255,0.18), transparent 55%),
+        linear-gradient(160deg, #0f766e, #115e59);
+      color: #f7fffe;
+      padding: 48px 20px 52px;
+    }
+    .wrap { width: min(1040px, calc(100% - 32px)); margin: 0 auto; }
+    .eyebrow {
+      display: inline-block;
+      border: 1px solid rgba(255,255,255,0.45);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.85rem;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.3rem);
+      line-height: 1.15;
+      margin: 0 0 10px;
+    }
+    .lead { max-width: 42rem; margin: 0 0 22px; color: #e7f7f6; }
+    .rating {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      align-items: baseline;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 22px;
+    }
+    .rating b { font-size: 1.6rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      border: 1px solid transparent;
+    }
+    .btn-solid { background: #ffffff; color: #0b5c56; }
+    .btn-ghost { border-color: rgba(255,255,255,0.7); color: #ffffff; }
+    main { padding: 28px 0 48px; }
+    .grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 18px; }
+    section.card, form.card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    h2 { margin: 0 0 6px; font-size: 1.35rem; color: var(--teal-dark); }
+    .sub { margin: 0 0 16px; color: var(--muted); font-size: 0.95rem; }
+    dl { margin: 0; }
+    .row { padding: 12px 0; border-top: 1px solid var(--line); }
+    .row:first-of-type { border-top: 0; padding-top: 0; }
+    dt { color: var(--muted); font-size: 0.86rem; }
+    dd { margin: 2px 0 0; font-weight: 650; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 10px 0; border-bottom: 1px solid var(--line); }
+    th { color: var(--muted); font-weight: 600; width: 42%; }
+    label { display: block; font-weight: 650; margin: 12px 0 6px; }
+    input, textarea {
+      width: 100%;
+      border: 1px solid #b7d4d4;
+      border-radius: 10px;
+      padding: 11px 12px;
+      font: inherit;
+      background: #fff;
+      color: var(--ink);
+    }
+    textarea { min-height: 110px; resize: vertical; }
+    button.btn { cursor: pointer; font: inherit; font-weight: 700; width: 100%; margin-top: 14px; background: var(--teal); color: #fff; }
+    .note { color: var(--muted); font-size: 0.88rem; margin: 10px 0 0; }
+    .confirm {
+      display: none;
+      margin-top: 12px;
+      background: var(--soft);
+      border: 1px solid #b7d9d6;
+      color: #0b4a45;
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .confirm.show { display: block; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 18px 0 28px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="banner">Preview Concept — Prepared for A+ Dental Care Haven - Makati</div>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Makati City · Metro Manila</div>
+      <h1>A+ Dental Care Haven - Makati</h1>
+      <p class="lead">This preview shows only the public Google Maps details: name, rating, address, phone, and opening hours. It is not the clinic’s official website.</p>
+      <div class="rating" aria-label="Google Maps rating">
+        <b>5.0</b>
+        <span>Google Maps rating</span>
+        <span>103 ratings</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-solid" href="tel:+639985481203">Call 0998 548 1203</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=A%2B%20Dental%20Care%20Haven%20-%20Makati%202nd%20Floor%2C%20Unit%20203%2C%20Wilcon%20IT%20Hub%2C%20Don%20Chino%20Roces%20Ave%2C%20Makati%20City%2C%20Metro%20Manila%2C%20Philippines" target="_blank" rel="noopener noreferrer">Google Maps directions</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap grid">
+      <section class="card" id="details">
+        <h2>Clinic details</h2>
+        <p class="sub">As published on Google Maps</p>
+        <dl>
+          <div class="row">
+            <dt>Name</dt>
+            <dd>A+ Dental Care Haven - Makati</dd>
+          </div>
+          <div class="row">
+            <dt>Address</dt>
+            <dd>2nd Floor, Unit 203, Wilcon IT Hub, Don Chino Roces Ave, Makati City, Metro Manila, Philippines</dd>
+          </div>
+          <div class="row">
+            <dt>Phone</dt>
+            <dd><a href="tel:+639985481203">0998 548 1203</a></dd>
+          </div>
+          <div class="row">
+            <dt>Rating</dt>
+            <dd>5.0 Google Maps rating (103 ratings)</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="card" id="hours">
+        <h2>Opening hours</h2>
+        <p class="sub">Published hours</p>
+        <table>
+          <thead>
+            <tr><th>Day</th><th>Hours</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Monday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr><td>Tuesday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr><td>Wednesday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr><td>Thursday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr><td>Friday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr><td>Saturday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr><td>Sunday</td><td>9:00 AM – 6:00 PM</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Source: Mon–Sun 9:00 AM–6:00 PM, as listed on Google Maps.</p>
+      </section>
+
+      <form class="card" id="inquiry" novalidate>
+        <h2>Appointment inquiry</h2>
+        <p class="sub">Preview only. This form does not send a request to a server.</p>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+        <button class="btn" type="submit">Show preview confirmation</button>
+        <p class="note">This is a local preview. Submitting does not send the message to the clinic or to anyone else.</p>
+        <div class="confirm" id="confirm" role="status" aria-live="polite"></div>
+      </form>
+
+      <section class="card">
+        <h2>Preview limits</h2>
+        <p class="sub">Transparency note</p>
+        <p>This page does not include written patient reviews, staff names, treatment prices, or a service list that is not in the Google Maps details used here.</p>
+        <p>To contact the clinic directly, use the published phone number: <a href="tel:+639985481203">0998 548 1203</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">Preview Concept — Prepared for A+ Dental Care Haven - Makati. Details shown are from the public Google Maps listing dated 28 December 2026.</div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("inquiry");
+      var confirmBox = document.getElementById("confirm");
+      if (!form || !confirmBox) return;
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var name = document.getElementById("name");
+        var phone = document.getElementById("phone");
+        var message = document.getElementById("message");
+        if (!name.value.trim() || !phone.value.trim() || !message.value.trim()) {
+          confirmBox.textContent = "Please fill in name, phone, and message before showing the confirmation.";
+          confirmBox.classList.add("show");
+          return;
+        }
+        confirmBox.textContent = "This preview recorded the request locally and did not send it to the clinic or to any server.";
+        confirmBox.classList.add("show");
+      });
+    })();
+  </script>
+</body>
+</html>
